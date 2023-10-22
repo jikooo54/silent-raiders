@@ -4,3 +4,4 @@
 - 2023-10-18: add metadata generation script
 - 2023-10-18: tweak gas limits in config
 - 2023-10-20: improve error handling in deploy script
+- 2023-10-22: fix mint logic edge case
