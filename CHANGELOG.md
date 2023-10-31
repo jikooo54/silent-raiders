@@ -6,3 +6,4 @@
 - 2023-10-20: improve error handling in deploy script
 - 2023-10-22: fix mint logic edge case
 - 2023-10-31: style landing page
+- 2023-10-31: add tests for the allowlist
