@@ -9,3 +9,4 @@
 - 2023-10-31: add tests for the allowlist
 - 2023-11-02: fix nonce handling in mint
 - 2023-11-02: add security notes
+- 2023-11-02: add security notes
