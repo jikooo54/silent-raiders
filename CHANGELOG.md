@@ -7,3 +7,4 @@
 - 2023-10-22: fix mint logic edge case
 - 2023-10-31: style landing page
 - 2023-10-31: add tests for the allowlist
+- 2023-11-02: fix nonce handling in mint
