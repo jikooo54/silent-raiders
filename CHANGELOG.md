@@ -12,3 +12,4 @@
 - 2023-11-02: add security notes
 - 2023-11-06: fix nonce handling in mint
 - 2023-11-08: add frontend skeleton
+- 2023-11-08: fix nonce handling in mint
