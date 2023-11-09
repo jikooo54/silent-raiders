@@ -14,3 +14,4 @@
 - 2023-11-08: add frontend skeleton
 - 2023-11-08: fix nonce handling in mint
 - 2023-11-08: add tests for the allowlist
+- 2023-11-09: add pinata upload helper
