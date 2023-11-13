@@ -16,3 +16,4 @@
 - 2023-11-08: add tests for the allowlist
 - 2023-11-09: add pinata upload helper
 - 2023-11-13: update contract compiler
+- 2023-11-13: add events for tracking
