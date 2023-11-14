@@ -18,3 +18,4 @@
 - 2023-11-13: update contract compiler
 - 2023-11-13: add events for tracking
 - 2023-11-13: add initial project scaffold
+- 2023-11-14: add .env.example
