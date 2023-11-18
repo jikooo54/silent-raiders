@@ -19,3 +19,4 @@
 - 2023-11-13: add events for tracking
 - 2023-11-13: add initial project scaffold
 - 2023-11-14: add .env.example
+- 2023-11-18: fix royalty calculation
