@@ -22,3 +22,4 @@
 - 2023-11-18: fix royalty calculation
 - 2023-11-18: reduce contract size
 - 2023-11-19: clean up unused imports
+- 2023-11-19: add CI workflow
