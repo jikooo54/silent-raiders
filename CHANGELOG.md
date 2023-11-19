@@ -23,3 +23,4 @@
 - 2023-11-18: reduce contract size
 - 2023-11-19: clean up unused imports
 - 2023-11-19: add CI workflow
+- 2023-11-19: wire up wallet connect
