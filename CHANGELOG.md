@@ -24,3 +24,4 @@
 - 2023-11-19: clean up unused imports
 - 2023-11-19: add CI workflow
 - 2023-11-19: wire up wallet connect
+- 2023-11-20: tweak gas limits in config
