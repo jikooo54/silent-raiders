@@ -25,3 +25,4 @@
 - 2023-11-19: add CI workflow
 - 2023-11-19: wire up wallet connect
 - 2023-11-20: tweak gas limits in config
+- 2023-11-20: wire up wallet connect
