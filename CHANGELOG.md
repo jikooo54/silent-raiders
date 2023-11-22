@@ -27,3 +27,4 @@
 - 2023-11-20: tweak gas limits in config
 - 2023-11-20: wire up wallet connect
 - 2023-11-22: add pinata upload helper
+- 2023-11-22: bump dependency versions
