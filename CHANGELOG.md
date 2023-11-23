@@ -28,3 +28,4 @@
 - 2023-11-20: wire up wallet connect
 - 2023-11-22: add pinata upload helper
 - 2023-11-22: bump dependency versions
+- 2023-11-23: add collection config
