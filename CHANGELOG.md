@@ -31,3 +31,4 @@
 - 2023-11-23: add collection config
 - 2023-11-26: configure hardhat network
 - 2023-11-26: add batch mint support
+- 2023-12-12: add opensea metadata fields
