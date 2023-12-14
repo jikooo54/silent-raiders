@@ -32,3 +32,4 @@
 - 2023-11-26: configure hardhat network
 - 2023-11-26: add batch mint support
 - 2023-12-12: add opensea metadata fields
+- 2023-12-14: wire up wallet connect
