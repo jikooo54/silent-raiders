@@ -37,3 +37,4 @@
 - 2023-12-18: improve error handling in deploy script
 - 2023-12-18: fix mint logic edge case
 - 2023-12-19: configure hardhat network
+- 2023-12-20: add opensea metadata fields
