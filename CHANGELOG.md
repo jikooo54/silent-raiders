@@ -39,3 +39,4 @@
 - 2023-12-19: configure hardhat network
 - 2023-12-20: add opensea metadata fields
 - 2023-12-20: update license headers
+- 2023-12-20: add frontend skeleton
