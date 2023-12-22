@@ -40,3 +40,4 @@
 - 2023-12-20: add opensea metadata fields
 - 2023-12-20: update license headers
 - 2023-12-20: add frontend skeleton
+- 2023-12-22: fix royalty calculation
