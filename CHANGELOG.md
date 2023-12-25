@@ -42,3 +42,4 @@
 - 2023-12-20: add frontend skeleton
 - 2023-12-22: fix royalty calculation
 - 2023-12-25: add CI workflow
+- 2023-12-25: add events for tracking
