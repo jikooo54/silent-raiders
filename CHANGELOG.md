@@ -43,3 +43,4 @@
 - 2023-12-22: fix royalty calculation
 - 2023-12-25: add CI workflow
 - 2023-12-25: add events for tracking
+- 2023-12-29: reduce contract size
