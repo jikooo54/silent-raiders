@@ -45,3 +45,4 @@
 - 2023-12-25: add events for tracking
 - 2023-12-29: reduce contract size
 - 2023-12-30: style landing page
+- 2023-12-30: add security notes
