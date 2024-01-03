@@ -46,3 +46,4 @@
 - 2023-12-29: reduce contract size
 - 2023-12-30: style landing page
 - 2023-12-30: add security notes
+- 2024-01-03: add security notes
