@@ -48,3 +48,4 @@
 - 2023-12-30: add security notes
 - 2024-01-03: add security notes
 - 2024-01-05: update README with setup instructions
+- 2024-01-05: style landing page
