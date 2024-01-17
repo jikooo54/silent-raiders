@@ -50,3 +50,4 @@
 - 2024-01-05: update README with setup instructions
 - 2024-01-05: style landing page
 - 2024-01-17: add whitelist merkle verification
+- 2024-01-17: update README with setup instructions
