@@ -58,3 +58,4 @@
 - 2024-01-22: clean up unused imports
 - 2024-01-28: wire up wallet connect
 - 2024-01-28: add batch mint support
+- 2024-01-28: add frontend skeleton
