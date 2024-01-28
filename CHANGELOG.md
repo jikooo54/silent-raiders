@@ -56,3 +56,4 @@
 - 2024-01-20: clean up unused imports
 - 2024-01-22: optimize tokenURI loop
 - 2024-01-22: clean up unused imports
+- 2024-01-28: wire up wallet connect
