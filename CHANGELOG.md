@@ -59,3 +59,4 @@
 - 2024-01-28: wire up wallet connect
 - 2024-01-28: add batch mint support
 - 2024-01-28: add frontend skeleton
+- 2024-01-29: add initial project scaffold
